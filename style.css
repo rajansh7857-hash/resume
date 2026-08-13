@@ -1,0 +1,33 @@
+body {
+background-color : lightgray;
+  font-family : Arial, semi-serif;
+}
+
+.resume-box{
+  width:700px;
+  margin:2px auto;
+  padding:15px;
+  border:2px solid black;
+  background-color:white;
+}
+
+header{
+  text-align:center;
+  border-bottom:0px solid;
+  padding-bottom:15px;
+}
+section{
+  margin-top:20px;
+}
+h2,h3{
+  border-bottom:2px solid pink;
+  padding-bottom:5px
+}
+
+.contact-details a{
+  margin-right:20px;
+}
+
+footer{
+  text-align:center;
+}
